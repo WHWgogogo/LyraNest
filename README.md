@@ -16,7 +16,7 @@
   <a href="https://github.com/WHWgogogo/LyraNest/releases/latest">下载最新版</a> ·
   <a href="https://lyranest.top/">官网</a> ·
   <a href="#docker-compose-部署">Docker 部署</a> ·
-  <a href="releases/0.3.0/CHANGELOG.md">更新日志</a> ·
+  <a href="releases/0.3.1/CHANGELOG.md">更新日志</a> ·
   <a href="https://github.com/WHWgogogo/LyraNest-Community">开源社区版</a>
 </p>
 
@@ -24,62 +24,60 @@
 
 将音乐文件保存在自己的服务器、NAS 或电脑中，即可通过 Web、Windows、macOS、iOS、Android 和 Android TV 客户端管理、播放并同步个人音乐库。
 
-当前稳定版本：`0.3.0`
+当前稳定版本：`0.3.1`
 
 
 交流 QQ 群：`700454910`
 
-## 0.3.0 更新日志
+## 0.3.1 更新日志
 
-### 音乐视频（MV）媒体库
+### 全新「K 歌」系统上线
 
-- **新增「音乐视频」媒体库**：MV 与歌曲分开管理，建库、扫描、刮削各有独立入口。
-- **MV 多音轨识别**：KTV 文件里的原唱与伴奏会被自动识别并标注，播放时可随时切换。
-- MV 自动抽帧生成封面。
-- **歌曲与 MV 双向关联**：可以从歌曲跳到它的 MV，也可以从 MV 看回这首歌；关联错了能手动解绑重绑。
-- 新增 MV 管理面板：改信息、看刮削候选、换绑解绑，客户端与网页端都能操作。
-- 全平台支持：手机、桌面、电视、网页、鸿蒙都能播 MV。电视端遥控器可以直接把焦点移到 MV 图标，手机端支持手势与横屏。
-- MV 支持 DLAN 投屏。
+- 新增手机 / 桌面端 K 歌大厅与舞台，支持原唱 / 伴奏切换、录唱试听、本地录音管理、音准轨道实时评分与人声伴奏混音。
+- 支持按需接入可选的旁路 AI 伴奏分离节点，不占用 NAS 本体性能，并支持夜间空闲时段自动处理与任务队列管理。
+- 有 MV 的歌曲支持「上方画面 + 下方歌词」上下分屏，并支持滑动歌词跳转继续录唱。
+- Android TV 端（含安卓 5 老电视版）新增 16:9 大屏 K 歌舞台，支持手机扫码充当无线麦克风与双人合唱。
 
-### 投屏与歌词
+### 全新 2026 年度总结（全端同步）
 
-- DLAN 投屏时电视上不再只有声音：会自动生成一屏画面，左边封面、右边滚动歌词。
-- DLAN 投屏支持逐字歌词。
-- 新增「逐字弹跳」歌词表现样式。
-- 新增 macOS 桌面歌词。
+- 覆盖手机、Web、桌面与 TV 端 16:9 大屏，以全屏故事卡片呈现：包含「年度首次相遇」起点卡、封面墙、听歌月历、单曲循环日、歌手占比与歌词翻翻卡。
+- 提供三套海报风格，手机端支持直接保存海报到系统相册，并可一键收藏年度歌单。
+- 管理员可在后台灵活设置年度总结的开启时间与预览年份。
 
-### 跨端与播放
+### 发现页全新「拾光墙」
 
-- 新增跨端设置同步：在手机上改的设置，桌面端登同一个账号就是同一份。
-- 新增无缝漫游播放：从客厅走到卧室，换个设备接着播刚才那首，进度不丢。
-- 桌面端新增全局快捷键：即使应用在后台，也能用键盘控制播放、切歌、暂停。
-- 新增「正在播放」桌面小组件，Android 与 iOS 都有；卡片上能看封面、歌名、歌手、歌词和进度，也能直接暂停、切歌、收藏、切换播放顺序。
+- 发现页顶部常驻一张无边界、可任意方向拖拽的沉浸式封面墙，轻触封面即刻播放，点击底部播放条直达完整播放页，支持「换一批」重新编排。
+- 年度总结开启期间，将与年度总结卡片在发现页自动轮播展示，悬浮小卡片可随时关闭。
 
-### 存储、曲库与插件
+### 全新实时调音与变调
 
-- 新增 WebDAV 远程存储挂载：曲库可以直接挂网盘，不用先下载到本地；有声书和 MV 库同样支持。
-- 新增专辑内按碟分组，多碟专辑不再混成一长条，默认关闭，设置内开启。
-- 曲库新增「跳到当前播放的歌曲」按钮。
-- 插件中心重做：官方插件一键下载即用。
-- 新增「液体玻璃」外观，默认关闭，设置内开启。
+- 普通播放页与 K 歌舞台共用全新调音与变调面板，日常听歌调节听感、唱歌降调更轻松。
 
-### 问题修复
+### iOS 灵动岛与后台播控升级
 
-- 修复 Windows 端鼠标滚轮偶尔失灵的问题。
-- 修复「播不出来的歌」卡住整个队列的问题。
-- 修复高采样率无损文件的频谱图无法加载的问题。
-- 修复 MP3 被误判成无损的问题。
-- 修复切歌后码率显示错误的问题。
-- 修复播放列表被截断成一百首的问题。
-- 修复换服务器时协议沿用上一台的 http(s) 协议，导致无法正确连接的问题。
-- 修复批量刮削会跳过歌词，导致歌词一直刮不到的问题。
-- 修复文件夹浏览页不能下拉刷新的问题。
-- 修复 Windows 托盘图标消失后无法退出、文件一直被占用的问题。
-- 修复 Windows 最小化再恢复后画面冻结的问题。
-- 修复 iOS 侧载安装后打开黑屏的问题。
-- 修复 DLAN 投屏后电视黑屏、投送后一直不起播的问题。
+- 新增灵动岛 / 锁屏实时活动（Live Activities），完善锁屏与控制中心播控体验。
 
-完整更新记录请查看 [`releases/0.3.0/CHANGELOG.md`](releases/0.3.0/CHANGELOG.md)。
+### 跨应用账号绑定与扫码互登
+
+- 设置页新增「账号绑定」，授权绑定律巢相册后，双端支持互相扫码快捷登录，并统一手机、Web、TV、鸿蒙全端扫码体验。
+
+### 体验与能力提升
+
+- **MV 能力全面升级**：支持 `.strm` 远程流 MV、音乐库同伴 `.mkv` 视频识别、内嵌封面与多格式字幕渲染，优化切轨与进度对齐。
+- **登录有效期延长至 90 天**：管理员可在设置中自由调整单次登录有效时长。
+- **播放循环模式记忆**：切换循环模式后跨重启自动保留。
+- **横屏播放页重构**：平板与桌面横屏控台分层更清晰，状态栏更沉浸。
+- **搜索批量操作补全**：长按多选批量操作现已支持包含「仅歌词匹配」的曲目。
+
+### 修复 0.3.0 正式版已知问题
+
+- 修复 **WebDAV 远端挂载**在长流播放时约 30 秒中断、目录浏览偶发漏文件、远端 MV 海报/字幕/监听失效的问题。
+- 修复挂载的 **WebDAV 与远程 `.strm` 曲目**无法生成频谱图和律动效果的问题。
+- 修复 **Web 端曲库封面**在页面停留较久后因令牌过期而加载失败的问题。
+- 修复 **iOS 后台**播完一首后停住及曲间切歌中断的问题。
+- 修复桌面端**鼠标滚轮**偶发失效的问题。
+
+完整更新记录请查看 [`releases/0.3.1/CHANGELOG.md`](releases/0.3.1/CHANGELOG.md)。
 
 ## 功能简介
 
@@ -198,38 +196,38 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `LyraNest-0.3.0-android-arm64.apk` | Android 手机、平板客户端 |
-| `LyraNest-0.3.0-ios-arm64.ipa` | iOS 移动客户端（测试阶段，无签名，需自行签名侧载安装） |
-| `LyraNest-0.3.0-harmony.hap` | 华为鸿蒙 HarmonyOS 原生客户端（测试阶段，无签名，需开发者模式安装） |
-| `LyraNest-0.3.0-windows-x64.zip` | Windows 桌面客户端 |
-| `LyraNest-Server-0.3.0-windows-x64.zip` | Windows 服务端独立运行包 |
-| `LyraNest-0.3.0-macos-universal.dmg` | macOS 桌面客户端（通用架构 DMG，测试阶段，无签名，需允许安全偏好） |
-| `LyraNest-0.3.0-macos-universal.zip` | macOS 桌面客户端（通用架构免安装 ZIP 归档，测试阶段，无签名） |
-| `LyraNest-TV-0.3.0-arm64-v8a.apk` | Android TV ARM64 客户端 |
-| `LyraNest-TV-0.3.0-armeabi-v7a.apk` | Android TV ARM32 客户端 |
-| `LyraNest-TV-Android5-0.3.0-arm64-v8a.apk` | Android 5/6 老设备 TV ARM64 客户端 |
-| `LyraNest-TV-Android5-0.3.0-armeabi-v7a.apk` | Android 5/6 老设备 TV ARM32 客户端 |
-| `LyraNest-TV-Android5-0.3.0-universal.apk` | Android 5/6 老设备 TV 通用架构客户端 |
-| `LyraNest-0.3.0-fnos-x86.fpk` | 飞牛 fnOS x86 原生安装包（NAS 用户推荐） |
-| `LyraNest-0.3.0-fnos-arm.fpk` | 飞牛 fnOS ARM 原生安装包 |
-| `LyraNest-Compat-0.3.0-fnos-x86.fpk` | fnOS x86 兼容版（不依赖统一网关） |
-| `LyraNest-Compat-0.3.0-fnos-arm.fpk` | fnOS ARM 兼容版（不依赖统一网关） |
-| `LyraNest-0.3.0-synology-x86_64.spk` | Synology DSM x86_64 原生安装包 |
-| `LyraNest-0.3.0-synology-armv8.spk` | Synology DSM ARM64 原生安装包 |
-| `LyraNest-0.3.0-terramaster-x86_64.deb` | 铁威马 TOS 7 x86_64 原生安装包 |
-| `LyraNest-0.3.0-terramaster-aarch64.deb` | 铁威马 TOS 7 ARM64 原生安装包 |
-| `LyraNest-0.3.0-qnap-x86_64.qpkg` | QNAP x86_64 原生安装包 |
-| `LyraNest-0.3.0-qnap-arm_64.qpkg` | QNAP ARM64 原生安装包 |
-| `LyraNest-0.3.0-ugnas-amd64.upk` | 绿联 NAS AMD64 原生安装包 |
-| `LyraNest-0.3.0-ugnas-arm64.upk` | 绿联 NAS ARM64 原生安装包 |
-| `LyraNest-0.3.0-cwnas.cpk` | 畅网 NAS (CWNAS / AINAS) 原生应用包 |
-| `LyraNest-0.3.0-docker-linux-amd64.tar.gz` | Docker Linux AMD64 离线镜像归档（`docker load`） |
-| `LyraNest-0.3.0-docker-linux-arm64.tar.gz` | Docker Linux ARM64 离线镜像归档（`docker load`） |
+| `LyraNest-0.3.1-android-arm64.apk` | Android 手机、平板客户端 |
+| `LyraNest-0.3.1-ios-arm64.ipa` | iOS 移动客户端（测试阶段，无签名，需自行签名侧载安装） |
+| `LyraNest-0.3.1-harmony.hap` | 华为鸿蒙 HarmonyOS 原生客户端（测试阶段，无签名，需开发者模式安装） |
+| `LyraNest-0.3.1-windows-x64.zip` | Windows 桌面客户端 |
+| `LyraNest-Server-0.3.1-windows-x64.zip` | Windows 服务端独立运行包 |
+| `LyraNest-0.3.1-macos-universal.dmg` | macOS 桌面客户端（通用架构 DMG，测试阶段，无签名，需允许安全偏好） |
+| `LyraNest-0.3.1-macos-universal.zip` | macOS 桌面客户端（通用架构免安装 ZIP 归档，测试阶段，无签名） |
+| `LyraNest-TV-0.3.1-arm64-v8a.apk` | Android TV ARM64 客户端 |
+| `LyraNest-TV-0.3.1-armeabi-v7a.apk` | Android TV ARM32 客户端 |
+| `LyraNest-TV-Android5-0.3.1-arm64-v8a.apk` | Android 5/6 老设备 TV ARM64 客户端 |
+| `LyraNest-TV-Android5-0.3.1-armeabi-v7a.apk` | Android 5/6 老设备 TV ARM32 客户端 |
+| `LyraNest-TV-Android5-0.3.1-universal.apk` | Android 5/6 老设备 TV 通用架构客户端 |
+| `LyraNest-0.3.1-fnos-x86.fpk` | 飞牛 fnOS x86 原生安装包（NAS 用户推荐） |
+| `LyraNest-0.3.1-fnos-arm.fpk` | 飞牛 fnOS ARM 原生安装包 |
+| `LyraNest-Compat-0.3.1-fnos-x86.fpk` | fnOS x86 兼容版（不依赖统一网关） |
+| `LyraNest-Compat-0.3.1-fnos-arm.fpk` | fnOS ARM 兼容版（不依赖统一网关） |
+| `LyraNest-0.3.1-synology-x86_64.spk` | Synology DSM x86_64 原生安装包 |
+| `LyraNest-0.3.1-synology-armv8.spk` | Synology DSM ARM64 原生安装包 |
+| `LyraNest-0.3.1-terramaster-x86_64.deb` | 铁威马 TOS 7 x86_64 原生安装包 |
+| `LyraNest-0.3.1-terramaster-aarch64.deb` | 铁威马 TOS 7 ARM64 原生安装包 |
+| `LyraNest-0.3.1-qnap-x86_64.qpkg` | QNAP x86_64 原生安装包 |
+| `LyraNest-0.3.1-qnap-arm_64.qpkg` | QNAP ARM64 原生安装包 |
+| `LyraNest-0.3.1-ugnas-amd64.upk` | 绿联 NAS AMD64 原生安装包 |
+| `LyraNest-0.3.1-ugnas-arm64.upk` | 绿联 NAS ARM64 原生安装包 |
+| `LyraNest-0.3.1-cwnas.cpk` | 畅网 NAS (CWNAS / AINAS) 原生应用包 |
+| `LyraNest-0.3.1-docker-linux-amd64.tar.gz` | Docker Linux AMD64 离线镜像归档（`docker load`） |
+| `LyraNest-0.3.1-docker-linux-arm64.tar.gz` | Docker Linux ARM64 离线镜像归档（`docker load`） |
 | `docker-compose.yml` | Docker Compose 在线部署配置 |
 
 ## 飞牛 fnOS 原生 FPK 安装（推荐）
 
-飞牛 NAS 用户请从 [GitHub 最新发行版](https://github.com/WHWgogogo/LyraNest/releases/latest) 下载对应架构的 FPK：x86_64 使用 `LyraNest-0.3.0-fnos-x86.fpk`，ARM64 使用 `LyraNest-0.3.0-fnos-arm.fpk`；标准版与兼容版二选一，不可同时安装。
+飞牛 NAS 用户请从 [GitHub 最新发行版](https://github.com/WHWgogogo/LyraNest/releases/latest) 下载对应架构的 FPK：x86_64 使用 `LyraNest-0.3.1-fnos-x86.fpk`，ARM64 使用 `LyraNest-0.3.1-fnos-arm.fpk`；标准版与兼容版二选一，不可同时安装。
 
 安装后，在应用设置中授权音乐目录并启动 LyraNest。默认使用飞牛统一网关访问：在你平时打开飞牛管理界面的局域网地址后追加 `/app/lyranest`。
 
@@ -237,26 +235,26 @@
 
 ## 畅网 NAS (CWNAS / AINAS) 原生 CPK 安装
 
-畅网 NAS 用户可下载 `LyraNest-0.3.0-cwnas.cpk`。在畅网 NAS 系统应用管理器中点击“手动安装 / 本地安装”，选择下载的 `.cpk` 文件即可一键部署并注册后台服务与入口图标。
+畅网 NAS 用户可下载 `LyraNest-0.3.1-cwnas.cpk`。在畅网 NAS 系统应用管理器中点击“手动安装 / 本地安装”，选择下载的 `.cpk` 文件即可一键部署并注册后台服务与入口图标。
 
 ## 其他 NAS 原生安装包
 
 QNAP、Synology DSM、绿联 NAS 与铁威马 TOS 7 用户可从 [GitHub 最新发行版](https://github.com/WHWgogogo/LyraNest/releases/latest) 下载对应的原生包，在各自系统的应用中心或套件中心选择手动安装。请先在 NAS 系统信息中确认 CPU 架构：x86/x86_64 或 AMD64 设备使用 `x86_64`/`amd64` 文件，ARM64 设备使用 `arm_64`/`armv8`/`aarch64` 文件；不同 NAS 系统的安装包不能交叉安装。
 
-- QNAP：`LyraNest-0.3.0-qnap-x86_64.qpkg` 或 `LyraNest-0.3.0-qnap-arm_64.qpkg`。
-- Synology DSM：`LyraNest-0.3.0-synology-x86_64.spk` 或 `LyraNest-0.3.0-synology-armv8.spk`。
-- 绿联 NAS：`LyraNest-0.3.0-ugnas-amd64.upk` 或 `LyraNest-0.3.0-ugnas-arm64.upk`。
-- 铁威马 TOS 7：`LyraNest-0.3.0-terramaster-x86_64.deb` 或 `LyraNest-0.3.0-terramaster-aarch64.deb`。
+- QNAP：`LyraNest-0.3.1-qnap-x86_64.qpkg` 或 `LyraNest-0.3.1-qnap-arm_64.qpkg`。
+- Synology DSM：`LyraNest-0.3.1-synology-x86_64.spk` 或 `LyraNest-0.3.1-synology-armv8.spk`。
+- 绿联 NAS：`LyraNest-0.3.1-ugnas-amd64.upk` 或 `LyraNest-0.3.1-ugnas-arm64.upk`。
+- 铁威马 TOS 7：`LyraNest-0.3.1-terramaster-x86_64.deb` 或 `LyraNest-0.3.1-terramaster-aarch64.deb`。
 
 ## Docker 镜像
 
 服务端镜像统一命名为：
 
 ```text
-ghcr.io/whwgogogo/lyranest-server:0.3.0
+ghcr.io/whwgogogo/lyranest-server:0.3.1
 ```
 
-生产环境请固定 `LYRANEST_VERSION=0.3.0`。同时发布 `0.3.0` 与 `latest` 标签，其中 `latest` 指向当前稳定版 `0.3.0`；同一个多架构标签会按设备自动选择 AMD64 或 ARM64 镜像。
+生产环境请固定 `LYRANEST_VERSION=0.3.1`。同时发布 `0.3.1` 与 `latest` 标签，其中 `latest` 指向当前稳定版 `0.3.1`；同一个多架构标签会按设备自动选择 AMD64 或 ARM64 镜像。
 
 > 如果 Docker 报出 `proxyconnect tcp ... 127.0.0.1:27897: connect: connection refused`，请移除 Docker 守护进程中失效的 HTTP/HTTPS 代理后再拉取。若设备不能联网，可使用本次发行的 Docker 离线包并按下方命令导入和标记镜像。
 
@@ -267,7 +265,7 @@ ghcr.io/whwgogogo/lyranest-server:0.3.0
 ```yaml
 services:
   music-server:
-    image: ghcr.io/whwgogogo/lyranest-server:${LYRANEST_VERSION:-0.3.0}
+    image: ghcr.io/whwgogogo/lyranest-server:${LYRANEST_VERSION:-0.3.1}
     container_name: lyranest-server
     restart: unless-stopped
     mem_limit: 256m
@@ -284,7 +282,7 @@ services:
       GOGC: "100"
       MEDIA_EXTRACT_CONCURRENCY: "4"
       MEDIA_SCRAPE_CONCURRENCY: "2"
-      MUSICBRAINZ_USER_AGENT: "LyraNest/0.3.0 (+https://github.com/WHWgogogo/LyraNest)"
+      MUSICBRAINZ_USER_AGENT: "LyraNest/0.3.1 (+https://github.com/WHWgogogo/LyraNest)"
       MUSICBRAINZ_BASE_URL: "https://musicbrainz.org"
       MUSICBRAINZ_TIMEOUT: "20s"
       LOG_LEVEL: "info"
@@ -317,11 +315,11 @@ docker compose up -d
 
 ### 2. GHCR 无法访问时离线部署
 
-优先下载与设备架构匹配的 Docker 离线镜像归档：AMD64 使用 `LyraNest-0.3.0-docker-linux-amd64.tar.gz`，ARM64 使用 `LyraNest-0.3.0-docker-linux-arm64.tar.gz`。两份归档均包含完整镜像，按设备架构选择其中一份即可。
+优先下载与设备架构匹配的 Docker 离线镜像归档：AMD64 使用 `LyraNest-0.3.1-docker-linux-amd64.tar.gz`，ARM64 使用 `LyraNest-0.3.1-docker-linux-arm64.tar.gz`。两份归档均包含完整镜像，按设备架构选择其中一份即可。
 
 ```bash
-docker load -i LyraNest-0.3.0-docker-linux-amd64.tar.gz
-docker tag lyranest-server:0.3.0-amd64 ghcr.io/whwgogogo/lyranest-server:0.3.0
+docker load -i LyraNest-0.3.1-docker-linux-amd64.tar.gz
+docker tag lyranest-server:0.3.1-amd64 ghcr.io/whwgogogo/lyranest-server:0.3.1
 curl -fLO https://github.com/WHWgogogo/LyraNest/releases/latest/download/docker-compose.yml
 mkdir -p music downloads data cache
 docker compose up -d --pull never
@@ -330,8 +328,8 @@ docker compose up -d --pull never
 ARM64 设备使用下面的归档和本地标签：
 
 ```bash
-docker load -i LyraNest-0.3.0-docker-linux-arm64.tar.gz
-docker tag lyranest-server:0.3.0-arm64 ghcr.io/whwgogogo/lyranest-server:0.3.0
+docker load -i LyraNest-0.3.1-docker-linux-arm64.tar.gz
+docker tag lyranest-server:0.3.1-arm64 ghcr.io/whwgogogo/lyranest-server:0.3.1
 docker compose up -d --pull never
 ```
 
